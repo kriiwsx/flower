@@ -4,6 +4,7 @@ h1{
     font-family: "Brush Script MT", cursive;
     font-size: 350%;
     transition-duration: 1s;
+    margin-bottom: 5px;
 }
 h6{
     text-align: center;
@@ -13,12 +14,12 @@ h6{
     color: rgb(150, 197, 237);
     transition-duration: 2s;
     background-color: none;
+    margin-top: 5px;
 }
        h6:hover{
         color:rgb(61, 58, 58);
         text-transform: uppercase;
-        display:block;
-        background-color: brown;
+           
        }
 body{
     background-color: rgb(196, 247, 201); 
@@ -48,5 +49,4 @@ button:hover{
     color: blueviolet;
     background-color: azure;
     transition-duration: 3s;
-
 }
